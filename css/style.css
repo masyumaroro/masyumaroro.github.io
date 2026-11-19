@@ -523,6 +523,7 @@ header.scrolled {
   text-align: center;
 }
 
+.news-section h1,
 .news-section h2 {
   margin: 0;
   font-size: 30px;
@@ -1235,6 +1236,7 @@ footer {
 
   /* Other */
   .news-section { padding: 36px 24px; }
+  .news-section h1,
   .news-section h2 { font-size: 24px; }
 
   .contact-callout { flex-direction: column; text-align: center; }
@@ -1266,4 +1268,13 @@ footer {
   .hero-actions { flex-direction: column; }
   .hero-actions .btn { justify-content: center; }
   .services-grid { grid-template-columns: 1fr; }
+}
+
+/* SEO・アクセシビリティ用：画面には出さず検索エンジン・読み上げに伝える見出し */
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0);
+  white-space: nowrap; border: 0;
 }
